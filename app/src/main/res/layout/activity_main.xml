@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:background="#1A1A2E">
+
+    <!-- Título -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🪙 Cara ou Coroa"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="#E2B96F"
+        android:layout_marginBottom="32dp"/>
+
+    <!-- Imagem da moeda -->
+    <ImageView
+        android:id="@+id/imageViewMoeda"
+        android:layout_width="180dp"
+        android:layout_height="180dp"
+        android:src="@drawable/logo"
+        android:layout_marginBottom="24dp"
+        android:contentDescription="Moeda"/>
+
+    <!-- Resultado -->
+    <TextView
+        android:id="@+id/textResultado"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Escolha Cara ou Coroa!"
+        android:textSize="18sp"
+        android:textColor="#FFFFFF"
+        android:gravity="center"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- Placar -->
+    <TextView
+        android:id="@+id/textPlacar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Cara: 0  |  Coroa: 0"
+        android:textSize="14sp"
+        android:textColor="#A0A0C0"
+        android:layout_marginBottom="32dp"/>
+
+    <!-- Botões Cara / Coroa -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="16dp">
+
+        <Button
+            android:id="@+id/btnCara"
+            android:layout_width="130dp"
+            android:layout_height="wrap_content"
+            android:text="😊 Cara"
+            android:textSize="16sp"
+            android:backgroundTint="#E2B96F"
+            android:textColor="#1A1A2E"
+            android:layout_marginEnd="12dp"/>
+
+        <Button
+            android:id="@+id/btnCoroa"
+            android:layout_width="130dp"
+            android:layout_height="wrap_content"
+            android:text="👑 Coroa"
+            android:textSize="16sp"
+            android:backgroundTint="#E2B96F"
+            android:textColor="#1A1A2E"/>
+    </LinearLayout>
+
+    <!-- Botão Reset -->
+    <Button
+        android:id="@+id/btnReset"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="🔄 Reiniciar"
+        android:textSize="14sp"
+        android:backgroundTint="#3A3A5C"
+        android:textColor="#FFFFFF"/>
+
+</LinearLayout>
